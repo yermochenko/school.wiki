@@ -4,7 +4,7 @@
 
 Гантели состоит из двух шаров радиуса <code>R</code>, цилиндрической ручки длиной <code>L = 3∙R</code> и диаметром <code>d = R</code>. Шары соединены с ручкой с помощью усечённого конуса. Плотность материала гантели равна <code>10 г/см³</code>.
 
-[[File:raw.githubusercontent.com/yermochenko/school/master/img/drawing01.png|frame|300px|чертёж]]
+[[File:https://github.com/yermochenko/school/blob/master/img/drawing01.png|frame|300px|чертёж]]
 
 Объём шара можно вычислить по формуле:
 
